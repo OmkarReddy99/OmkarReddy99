@@ -5,7 +5,6 @@ Welcome to my GitHub portfolio. Here, you'll find projects that showcase my skil
 
 ## 🚀 About Me
 - 🎓 Studying **Cyber Security** at Lovely Professional University.
-- ✍️ Writer & Infographic Designer.
 - 🔍 Interested in **Neural Networks, Deep Learning, and Optimization Algorithms**.
 
 ## 🛠 Skills
