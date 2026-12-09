@@ -24,10 +24,10 @@ Welcome to my GitHub portfolio. Here, you'll find projects that showcase my skil
 
 
 ## 📫 Connect With Me
-- 📧 Email: [omkarreddyaenuguu11@gmail.com]
+- 📧 Email: [omkarreddyaenuguu99@gmail.com]
 - 💼 LinkedIn: (https://www.linkedin.com/in/omkar-reddy-357551220/)
 - 🐦 Twitter: [@Omkarreddy199](https://x.com/Omkarreddy199))
-- 🌐 Portfolio: [Your Website](Your Portfolio URL)
+  
 
 ---
 
